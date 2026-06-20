@@ -1,0 +1,109 @@
+body {
+  font-family: 'Cairo', sans-serif;
+  background-image: url(./Copilot_20250919_234849.png);
+  background-size: cover;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  color: #61189c;
+}
+
+form input {
+  padding: 10px;
+  width: 50%;
+  margin-right: 10px;
+  border-radius: 100px;
+}
+
+.glow-button {
+  padding: 10px 20px;
+  
+  color: white;
+
+    position: relative;
+    padding: 10px 15px;
+    font-size: 18px;
+    color: #ffffff;
+    background: #111;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index:1;
+    overflow: hidden;
+    transition: background 0.3s ease;
+}
+.glow-button::before{
+    content: '';
+    position:absolute;
+    top:-50%;
+    left:-50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg,#ff0000,#00ff00,#0000ff,#ff0000);
+    background-size: 400%;
+    animation: glow 5s linear infinite;
+    z-index:-1;
+    filter: blur(20px);
+}
+.glow-button:hover{
+    background: #222;
+
+}
+@keyframes glow{
+0%{
+    background-position:0% 50%;
+}
+50%{
+    background-position: 100% 50%;
+}
+100%{
+    background-position: 0% 50%;
+}
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: white;
+  margin: 10px auto;
+  padding: 10px;
+  width: 70%;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+ul li button {
+  background-color: #ff4d4d;       /* لون الخلفية */
+  color: white;                    /* لون النص */
+  border: none;                    /* إزالة الحدود */
+  padding: 5px 10px;               /* مساحة داخلية */
+  margin-left: 10px;               /* مسافة بين الزر والنص */
+  border-radius: 5px;              /* تدوير الحواف */
+  cursor: pointer;                 /* شكل المؤشر */
+  transition: background-color 0.3s ease;
+}
+
+ul li button:hover {
+  background-color: #cc0000;       /* لون عند المرور بالماوس */
+}
+.done-btn {
+  background-color: #4CAF50;
+}
+
+.done-btn:hover {
+  background-color: #388E3C;
+}
+
+.delete-btn {
+  background-color: #f44336;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}
